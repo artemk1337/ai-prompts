@@ -4,6 +4,10 @@ A curated collection of prompts for working with AI.
 
 This repository is a personal notebook for useful, practical, and reusable prompts that can be shared, refined, and reused across different tasks and models.
 
+## Prompts
+
+- [Token Economy](skills/token-economy/SKILL.md) - a prompt skill that strongly reduces token usage and helps use AI models more efficiently for precise, focused tasks.
+
 ## What you'll find
 
 - Clear prompt templates
