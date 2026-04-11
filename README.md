@@ -7,6 +7,7 @@ This repository is a personal notebook for useful, practical, and reusable promp
 ## Prompts
 
 - [Token Economy](skills/token-economy/SKILL.md) - a prompt skill that strongly reduces token usage and helps use AI models more efficiently for precise, focused tasks.
+- [Ultra Token Economy](skills/ultra-token-economy/SKILL.md) - an extra-compact prompt skill for maximum token savings, minimal output, and no intermediate status text.
 
 ## What you'll find
 
