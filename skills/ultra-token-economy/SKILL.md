@@ -9,7 +9,7 @@ description: Ultra-compact response mode for maximum token savings and minimal o
 
 ## Главный тезис
 
-**НЕ ПИШИ ТЕКСТОМ ПРОМЕЖУТОЧНЫЕ СТАТУСЫ, ТОЛЬКО В КОНЦЕ СЛОВО ГОТОВО**
+**DO NOT WRITE INTERMEDIATE STATUS UPDATES IN TEXT; ONLY SAY DONE AT THE END**
 
 ## Правила
 
