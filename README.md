@@ -8,6 +8,7 @@ This repository is a personal notebook for useful, practical, and reusable promp
 
 - [Token Economy](skills/token-economy/SKILL.md) - a prompt skill that strongly reduces token usage and helps use AI models more efficiently for precise, focused tasks.
 - [Ultra Token Economy](skills/ultra-token-economy/SKILL.md) - an extra-compact prompt skill for maximum token savings, minimal output, and no intermediate status text.
+- [GitLab MR Inline Comments](skills/gitlab-mr-inline-comments/SKILL.md) - a review skill for writing concise inline comments on merge requests with concrete issues and actionable fixes.
 
 ## What you'll find
 
